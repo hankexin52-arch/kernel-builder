@@ -32,20 +32,16 @@
     "notes": "Always built from pershoot's dev-susfs fork. That branch already carries manager-side KSU_SUSFS, so the official SUSFS patch is not needed (it did not apply to KernelSU-Next's own dev)."
   },
   "sukisu-nova": {
-    "aliases": [
-      "sukisu",
-      "suki",
-      "nova"
-    ],
+    "aliases": ["sukisu", "suki", "nova"],
     "display": "SukiSU Nova",
-    "repo": "SukiSU-Nova/SukiSU-Nova",
+    "repo": "hankexin52-arch/SukiSU-Nova-Sync",
     "apk": "https://t.me/Sukiksu/7114",
-    "ref": "main",
+    "ref": "builtin",
     "susfs_ref": "builtin",
     "setup": "kernel/setup.sh",
     "susfs": true,
-    "notes": "SUSFS builds check out the builtin branch, which already carries manager-side KSU_SUSFS."
-  },
+    "notes": "SukiSU Nova mirrored from Forgejo."
+}
   "bakasu": {
     "aliases": [
       "baka"
